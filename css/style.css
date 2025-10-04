@@ -1,0 +1,141 @@
+* {
+    margin: 5px;
+    padding: 5px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #ffeef6;
+    color: #333;
+}
+main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #fddde6, #fbcce2, #f8b8e0);
+}
+
+/*ENCABEZADO*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 70px;
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid #f48fb1;
+}
+
+header img {
+    width: 80px;
+    border-radius: 50%;
+    transition: transform 0.4s ease;
+}
+
+header img:hover {
+    transform: rotate(10deg) scale(1.1);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #7a0044;
+    background-color: #ffffffb7;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.titulo h1 {
+    font-style: italic;
+    color: #7a0044;
+    font-size: 2em;
+    margin-left: 15px;
+}
+
+.titulo h1 span {
+    color: #ff66b2;
+}
+
+nav ul li a:hover {
+    background-color: #ff8fb1;
+    color: white;
+    transform: scale(1.1);
+}
+
+article {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 5%;
+    text-align: left;
+}
+
+#textBox {
+    max-width: 500px;
+}
+
+#textBox h2 {
+    font-size: 3em;
+    color: #7a0044;
+    text-transform: uppercase;
+    line-height: 1.2em;
+    margin-bottom: 20px;
+}
+
+#textBox h2 span {
+    color: #ff66b2;
+}
+
+#textBox p {
+    color: #5c0059;
+    font-size: 1.1em;
+    margin-bottom: 25px;
+    line-height: 1.6em;
+}
+
+#textBox a {
+    background-color: #ff99cc;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+#textBox a:hover {
+    background-color: #ff66b2;
+    transform: scale(1.05);
+}
+
+/* img pirnc */
+#imgBox img {
+    width: 350px;
+    border-radius: 30px;
+    box-shadow: 0 0 20px #ff99cc;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#imgBox img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #ff66b2;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #7a0044;
+    font-size: 0.9em;
+    border-top: 2px solid #f48fb1;
+}
